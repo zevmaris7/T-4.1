@@ -82,3 +82,27 @@ while True:
     else:
         print("Vale valik!")
 
+
+
+
+# Ül 16
+    sisnimi=str(input("sisesta nimi: "))
+    if sisnimi.isalpha():
+        print("tere", sisnimi.capitalize())
+        arv=len(sisnimi)
+        print("tähed nimes: ",arv)
+        taishaalikud = "aeiouõäöü"
+        taishaalikuid = 0
+        kaashaalikuid = 0
+        for taht in sisnimi.lower():
+                if taht in taishaalikud:
+                    taishaalikuid += 1
+                else:
+                    kaashaalikuid += 1
+        print("Täishäälikuid:", taishaalikuid)
+        print("Kaashäälikuid:", kaashaalikuid)
+        tahed = sorted(set(sisnimi.lower()))
+        print("Tähed tähestiku järjekorras:", tahed)
+        break
+    else:
+         print("ei tohi  sisestata numbried")
